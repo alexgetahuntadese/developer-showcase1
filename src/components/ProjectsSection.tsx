@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
-import projectEcommerce from "@/assets/project-ecommerce.jpg";
-import projectDashboard from "@/assets/project-dashboard.jpg";
+import projectGesh from "@/assets/project-gesh.jpg";
+import projectShowcase from "@/assets/project-showcase.jpg";
 import projectSocial from "@/assets/project-social.jpg";
 import projectRealestate from "@/assets/project-realestate.jpg";
 
