@@ -10,7 +10,7 @@ const Navbar = () => {
     >
       <div className="max-w-5xl mx-auto flex justify-between items-center">
         <a href="#" className="font-display font-bold text-lg text-foreground">
-          portfolio<span className="text-primary">.</span>
+          Alexander<span className="text-primary">.</span>
         </a>
         <div className="flex gap-8">
           {["Projects", "About", "Contact"].map((item) => (
