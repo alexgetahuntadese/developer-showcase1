@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
-import projectEcommerce from "@/assets/project-ecommerce.jpg";
-import projectDashboard from "@/assets/project-dashboard.jpg";
+import projectGesh from "@/assets/project-gesh.jpg";
+import projectShowcase from "@/assets/project-showcase.jpg";
 import projectSocial from "@/assets/project-social.jpg";
 import projectRealestate from "@/assets/project-realestate.jpg";
 
@@ -10,7 +10,7 @@ const projects = [
     title: "Gesh Giving Platform",
     description: "A tithe and donation platform for Ethiopian churches worldwide. Features secure payments, verified churches, recurring donations, and mobile-first design serving 10K+ users across 25+ countries.",
     tags: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
-    image: projectEcommerce,
+    image: projectGesh,
     liveUrl: "https://gesh-giving-platform.vercel.app/",
     githubUrl: "#",
   },
@@ -18,7 +18,7 @@ const projects = [
     title: "Developer Showcase",
     description: "Personal portfolio and developer showcase built with modern web technologies. Features smooth animations, responsive design, and a clean UI.",
     tags: ["React", "TypeScript", "Tailwind", "Framer Motion"],
-    image: projectDashboard,
+    image: projectShowcase,
     liveUrl: "https://developer-showcase-waho.vercel.app/",
     githubUrl: "#",
   },
