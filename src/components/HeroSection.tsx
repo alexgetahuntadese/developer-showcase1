@@ -16,8 +16,11 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="font-mono text-sm tracking-widest text-muted-foreground mb-6 uppercase">
+          <p className="font-mono text-sm tracking-widest text-muted-foreground mb-2 uppercase">
             Web Developer & Designer
+          </p>
+          <p className="font-display text-2xl sm:text-3xl font-semibold text-foreground mb-6">
+            Alexander Getahun Tadese
           </p>
         </motion.div>
 
