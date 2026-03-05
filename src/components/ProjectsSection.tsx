@@ -18,7 +18,7 @@ const projects = [
     title: "Developer Showcase",
     description: "Personal portfolio and developer showcase built with modern web technologies. Features smooth animations, responsive design, and a clean UI.",
     tags: ["React", "TypeScript", "Tailwind", "Framer Motion"],
-    image: projectDashboard,
+    image: projectShowcase,
     liveUrl: "https://developer-showcase-waho.vercel.app/",
     githubUrl: "#",
   },
