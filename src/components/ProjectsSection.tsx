@@ -22,21 +22,7 @@ const projects = [
     liveUrl: "https://developer-showcase-waho.vercel.app/",
     githubUrl: "#",
   },
-  {
-    title: "Connectly",
-    description: "Social platform with real-time messaging, content feeds, and community features. Handles 10K+ concurrent users.",
-    tags: ["React", "GraphQL", "Redis", "AWS"],
-    image: projectSocial,
-    liveUrl: "#",
-    githubUrl: "#",
-  },
-  {
-    title: "HomeBase",
-    description: "Property listing platform with map integration, advanced filtering, virtual tours, and mortgage calculator.",
-    tags: ["Next.js", "Mapbox", "Prisma", "Tailwind"],
-    image: projectRealestate,
-    liveUrl: "#",
-    githubUrl: "#",
+  
   },
 ];
 
