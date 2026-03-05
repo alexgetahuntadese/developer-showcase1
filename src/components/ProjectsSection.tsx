@@ -7,19 +7,19 @@ import projectRealestate from "@/assets/project-realestate.jpg";
 
 const projects = [
   {
-    title: "ShopFlow",
-    description: "Full-stack e-commerce platform with real-time inventory, Stripe payments, and an admin dashboard. Built for scale.",
-    tags: ["React", "Node.js", "PostgreSQL", "Stripe"],
+    title: "Gesh Giving Platform",
+    description: "A tithe and donation platform for Ethiopian churches worldwide. Features secure payments, verified churches, recurring donations, and mobile-first design serving 10K+ users across 25+ countries.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
     image: projectEcommerce,
-    liveUrl: "#",
+    liveUrl: "https://gesh-giving-platform.vercel.app/",
     githubUrl: "#",
   },
   {
-    title: "InsightBoard",
-    description: "Analytics dashboard for SaaS metrics. Real-time data visualization, custom reports, and team collaboration features.",
-    tags: ["Next.js", "TypeScript", "D3.js", "Supabase"],
+    title: "Developer Showcase",
+    description: "Personal portfolio and developer showcase built with modern web technologies. Features smooth animations, responsive design, and a clean UI.",
+    tags: ["React", "TypeScript", "Tailwind", "Framer Motion"],
     image: projectDashboard,
-    liveUrl: "#",
+    liveUrl: "https://developer-showcase-waho.vercel.app/",
     githubUrl: "#",
   },
   {
