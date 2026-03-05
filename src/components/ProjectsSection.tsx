@@ -10,7 +10,7 @@ const projects = [
     title: "Gesh Giving Platform",
     description: "A tithe and donation platform for Ethiopian churches worldwide. Features secure payments, verified churches, recurring donations, and mobile-first design serving 10K+ users across 25+ countries.",
     tags: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
-    image: projectEcommerce,
+    image: projectGesh,
     liveUrl: "https://gesh-giving-platform.vercel.app/",
     githubUrl: "#",
   },
