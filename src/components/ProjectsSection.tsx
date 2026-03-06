@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
 import projectGesh from "@/assets/project-gesh.jpg";
 import projectShowcase from "@/assets/project-showcase.jpg";
+import projectMindSprint from "@/assets/project-mindsprintedu.jpg";
 
 const projects = [
   {
@@ -18,6 +19,14 @@ const projects = [
     tags: ["React", "TypeScript", "Tailwind", "Framer Motion"],
     image: projectShowcase,
     liveUrl: "https://developer-showcase-waho.vercel.app/",
+    githubUrl: "#",
+  },
+  {
+    title: "EthioQuiz 2050",
+    description: "An advanced learning platform for Ethiopian students (Grades 1-12) featuring interactive quizzes, progress tracking, AI-powered career simulator, and 2050+ questions across 12 subjects.",
+    tags: ["Next.js", "TypeScript", "AI", "Education"],
+    image: projectMindSprint,
+    liveUrl: "https://mindsprintedu.vercel.app/",
     githubUrl: "#",
   },
 ];
