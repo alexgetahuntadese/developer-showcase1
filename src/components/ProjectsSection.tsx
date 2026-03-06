@@ -22,8 +22,6 @@ const projects = [
     liveUrl: "https://developer-showcase-waho.vercel.app/",
     githubUrl: "#",
   },
-  
-  },
 ];
 
 const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: number }) => {
