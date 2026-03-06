@@ -21,6 +21,14 @@ const projects = [
     liveUrl: "https://developer-showcase-waho.vercel.app/",
     githubUrl: "#",
   },
+  {
+    title: "EthioQuiz 2050",
+    description: "An advanced learning platform for Ethiopian students (Grades 1-12) featuring interactive quizzes, progress tracking, AI-powered career simulator, and 2050+ questions across 12 subjects.",
+    tags: ["Next.js", "TypeScript", "AI", "Education"],
+    image: projectMindSprint,
+    liveUrl: "https://mindsprintedu.vercel.app/",
+    githubUrl: "#",
+  },
 ];
 
 const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: number }) => {
