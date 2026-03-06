@@ -29,7 +29,7 @@ const ContactSection = () => {
           transition={{ duration: 0.7, delay: 0.1 }}
         >
           <a
-            href="mailto:hello@example.com"
+            href="mailto:alexgetahuntadese@gmail.com"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium text-sm hover:opacity-90 transition-opacity"
           >
             <Mail className="w-4 h-4" />
