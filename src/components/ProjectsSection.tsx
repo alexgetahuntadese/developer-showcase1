@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
 import projectGesh from "@/assets/project-gesh.jpg";
 import projectShowcase from "@/assets/project-showcase.jpg";
+import projectMindSprint from "@/assets/project-mindsprintedu.jpg";
 
 const projects = [
   {
