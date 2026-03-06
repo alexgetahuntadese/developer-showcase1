@@ -36,7 +36,7 @@ const ContactSection = () => {
             Send Email
           </a>
           <a
-            href="tel:+2510992010092"
+            href="tel:+251992010092"
             className="inline-flex items-center gap-2 border border-border text-foreground px-6 py-3 rounded-lg font-medium text-sm hover:bg-secondary transition-colors"
           >
             <Phone className="w-4 h-4" />
