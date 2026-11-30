@@ -6,48 +6,48 @@
 
 @layer base {
   :root {
-    --background: 240 6% 7%;
-    --foreground: 40 10% 92%;
+    --background: 258 28% 7%;
+    --foreground: 270 22% 95%;
 
-    --card: 240 5% 11%;
-    --card-foreground: 40 10% 92%;
+    --card: 258 24% 10%;
+    --card-foreground: 270 22% 95%;
 
-    --popover: 240 5% 11%;
-    --popover-foreground: 40 10% 92%;
+    --popover: 258 24% 10%;
+    --popover-foreground: 270 22% 95%;
 
-    --primary: 38 92% 55%;
-    --primary-foreground: 240 6% 7%;
+    --primary: 267 88% 72%;
+    --primary-foreground: 258 35% 10%;
 
-    --secondary: 240 4% 16%;
-    --secondary-foreground: 40 10% 82%;
+    --secondary: 258 18% 16%;
+    --secondary-foreground: 270 18% 88%;
 
-    --muted: 240 4% 16%;
-    --muted-foreground: 240 5% 55%;
+    --muted: 258 18% 16%;
+    --muted-foreground: 258 10% 67%;
 
-    --accent: 38 92% 55%;
-    --accent-foreground: 240 6% 7%;
+    --accent: 273 55% 23%;
+    --accent-foreground: 270 22% 95%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 240 4% 18%;
-    --input: 240 4% 18%;
-    --ring: 38 92% 55%;
+    --border: 258 16% 21%;
+    --input: 258 16% 21%;
+    --ring: 267 88% 72%;
 
     --radius: 0.75rem;
 
-    --sidebar-background: 240 5% 9%;
-    --sidebar-foreground: 40 10% 92%;
-    --sidebar-primary: 38 92% 55%;
-    --sidebar-primary-foreground: 240 6% 7%;
-    --sidebar-accent: 240 4% 16%;
-    --sidebar-accent-foreground: 40 10% 92%;
-    --sidebar-border: 240 4% 18%;
-    --sidebar-ring: 38 92% 55%;
+    --sidebar-background: 258 27% 8%;
+    --sidebar-foreground: 270 22% 95%;
+    --sidebar-primary: 267 88% 72%;
+    --sidebar-primary-foreground: 258 35% 10%;
+    --sidebar-accent: 258 18% 16%;
+    --sidebar-accent-foreground: 270 22% 95%;
+    --sidebar-border: 258 16% 21%;
+    --sidebar-ring: 267 88% 72%;
 
-    --gradient-accent: linear-gradient(135deg, hsl(38, 92%, 55%), hsl(28, 95%, 50%));
-    --gradient-card: linear-gradient(145deg, hsl(240, 5%, 13%), hsl(240, 5%, 9%));
-    --shadow-glow: 0 0 40px -10px hsl(38, 92%, 55%, 0.3);
+    --gradient-accent: linear-gradient(120deg, hsl(275, 92%, 78%), hsl(244, 93%, 72%) 55%, hsl(316, 78%, 72%));
+    --gradient-card: linear-gradient(145deg, hsl(258, 25%, 12%), hsl(258, 28%, 8%));
+    --shadow-glow: 0 0 44px -12px hsl(267, 88%, 72%, 0.42);
   }
 }
 
@@ -58,11 +58,15 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse at 50% -18%, hsl(272 65% 28% / 0.28), transparent 52%),
+      radial-gradient(ellipse at 100% 45%, hsl(255 65% 24% / 0.12), transparent 38%);
+    background-attachment: fixed;
   }
 
   ::selection {
-    background: hsl(38, 92%, 55%, 0.3);
-    color: hsl(40, 10%, 92%);
+    background: hsl(267, 88%, 72%, 0.35);
+    color: hsl(270, 22%, 98%);
   }
 }
 
