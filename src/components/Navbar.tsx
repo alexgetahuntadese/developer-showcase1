@@ -13,7 +13,7 @@ const Navbar = () => {
           Alexander<span className="text-primary">.</span>
         </a>
         <div className="flex gap-8">
-          {["Projects", "About", "Contact"].map((item) => (
+          {["Projects", "Experience", "About", "Contact"].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}
